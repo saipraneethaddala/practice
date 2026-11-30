@@ -2,6 +2,6 @@
 
 int main()
 {
-	printf("Hello...World!!!!!!\n");
+	printf("Hello. from DEVELOPER A\n");
 	return 0;
 }
